@@ -1,0 +1,9 @@
+- **`self`**: é uma referência ao objeto desta classe que será instanciado (é obrigatório e deve ser sempre o primeiro parâmetro dos métodos definidos na classe).
+- **`__init__()`**: construtor da classe, executado automaticamente sempre que a classe é instanciada. Pode chamar quaisquer métodos da classe para isso.
+- **`class NomeDaClasse`**: nomeclatura de classe.
+- **`self.__nome`**: Atributos encapsulados iniciam com `__`.
+- **`__`**: Indica visibilidade privada.
+- **`@property`**: é usado quando o objetivo é retornar o valor de um atributo.
+- **`@<atributo>.setter`**: é usado quando o objetivo é alterar o valor de um atributo.
+- **`uma_pessoa._Pessoa__nome`**: acesso correto ao atributo `__nome` dentro do objeto `uma_pessoa`. Errado: `uma_pessoa.__nome`
+- **``**:
