@@ -59,3 +59,5 @@
 - _chave única_ ⇒ _valor_ (qualquer tipo de dado).
 - **chave** precisa ser **imutável**: normalmente string.
 - Python não garante ordenação das chaves, ou preservação da ordem.
+
+[] - Adicionar (tipos)[https://nbviewer.org/github/ricardoduarte/python-para-desenvolvedores/blob/master/Capitulo5/Capitulo5_Tipos.ipynb]
