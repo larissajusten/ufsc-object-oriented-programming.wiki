@@ -10,6 +10,11 @@
 - **`lista[:]`**: imprime todos elementos
 - **`lista[0:]`**: imprime do 0 até o final da lista
 - **`lista[:4]`**: imprime os 4 primeiro
-- **`lista.pop()`**: `== pop(-1)`, retorna e remove o último elemento
+- **`lista.pop()`**: ou `pop(-1)`, retorna e remove o último elemento
+- **`tupla = (2,)`**: particularidade de tuplas com um elemento
+- **`tupla = tuple([2,5,8])`**: ou `lista = list(tupla)`, convertendo de lista para tupla
+- **`tupla = (9,[2,5],12)`**: criando uma tupla com elemento mutável
+- **``**:
+- **``**:
 - **``**:
 - **``**:
