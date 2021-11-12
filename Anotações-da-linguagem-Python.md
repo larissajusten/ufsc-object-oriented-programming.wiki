@@ -5,5 +5,5 @@
 - **`__`**: Indica visibilidade privada.
 - **`@property`**: é usado quando o objetivo é retornar o valor de um atributo.
 - **`@<atributo>.setter`**: é usado quando o objetivo é alterar o valor de um atributo.
-- **`uma_pessoa._Pessoa__nome`**: acesso correto ao atributo `__nome` dentro do objeto `uma_pessoa`. Errado: `uma_pessoa.__nome`
+- **`uma_pessoa._Pessoa__nome`**: acesso correto ao atributo `__nome` dentro do objeto `uma_pessoa` (name mangling). Errado: `uma_pessoa.__nome`
 - **``**:
