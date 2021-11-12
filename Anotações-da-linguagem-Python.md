@@ -10,6 +10,6 @@
 - **`lista[:]`**: imprime todos elementos
 - **`lista[0:]`**: imprime do 0 até o final da lista
 - **`lista[:4]`**: imprime os 4 primeiro
-- **``**:
+- **`lista.pop()`**: `== pop(-1)`, retorna e remove o último elemento
 - **``**:
 - **``**:
