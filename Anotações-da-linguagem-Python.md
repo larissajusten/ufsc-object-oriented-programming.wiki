@@ -6,4 +6,10 @@
 - **`@property`**: é usado quando o objetivo é retornar o valor de um atributo.
 - **`@<atributo>.setter`**: é usado quando o objetivo é alterar o valor de um atributo.
 - **`uma_pessoa._Pessoa__nome`**: acesso correto ao atributo `__nome` dentro do objeto `uma_pessoa` (name mangling). Errado: `uma_pessoa.__nome`
+- **`lista[-1] = 'King Crimsom'`**: substituindo o ultimo elemento
+- **`lista[:]`**: imprime todos elementos
+- **`lista[0:]`**: imprime do 0 até o final da lista
+- **`lista[:4]`**: imprime os 4 primeiro
+- **``**:
+- **``**:
 - **``**:
