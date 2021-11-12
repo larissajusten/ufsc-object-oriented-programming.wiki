@@ -38,5 +38,26 @@
 - Podem ser ‘fatiadas’ (slice) como as strings
 - **Diferente das strings, são mutáveis**
 
-#### Dicionários
-- 
+#### Tuplas
+- Listas `imutáveis`
+- Não se pode acrescentar, apagar ou atribuir
+- Representada por parênteses (opcionais)
+- Podem ser **convertidas em listas** e vice-versa
+- Pode conter elementos mutáveis, mas não podem ser ‘re-atribuídos’
+
+#### 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
