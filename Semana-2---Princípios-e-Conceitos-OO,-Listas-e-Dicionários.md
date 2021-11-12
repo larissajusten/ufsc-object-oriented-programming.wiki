@@ -29,3 +29,14 @@
 **Identidade**:
 - Identificador do objeto (object handle)
 - Endereço de memória de um objeto
+
+### Listas, Dicionários e Similares
+
+#### Listas
+- Coleções heterogêneas de objetos
+- Diferentes tipos de dados
+- Podem ser ‘fatiadas’ (slice) como as strings
+- **Diferente das strings, são mutáveis**
+
+#### Dicionários
+- 
