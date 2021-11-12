@@ -37,10 +37,3 @@
 `+`Coesão: quando um módulo possui um _único objetivo_, onde todas as partes do módulo estão alinhadas com este objetivo (medida interna) <br/>
 `+`Acoplamento: _grau de dependência_ entre os módulos (medida externa) <br/>
 `=` **alta coesão** com **baixo acoplamento**
-
-
-
-
-
-
-
