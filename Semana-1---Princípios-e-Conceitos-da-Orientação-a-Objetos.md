@@ -21,18 +21,19 @@
 ### Pilares POO
 `Abstração` // `Encapsulamento` // `Herança` // `Polimorfismo` 
 
-### Classes
+### Abstração
+#### Classes
 - Uma classe é a definição de um grupo de objetos com propriedades(atributos), comportamento(operações) e semântica comuns
 - Classes podem ser identificadas examinando-se os substantivos importantes do sistema a ser modelado
 - Nome em: **UpperCamelCase**
 - **Métrica de Coesão**: representa a relação existente entre as operações de uma determinada classe e de sua responsabilidade
   - O objetivo é manter ALTA COESÃO: > coesão = melhor aplicação do Princípio da Responsabilidade Única (SOLID)
 
-### Atributos
+#### Atributos
 - Atributos encapsulados devem iniciar com duplo underline “__”
 - Nome em: **snake_case**
 
-### Coesão e Acoplamento 
+#### Coesão e Acoplamento 
 `+`Coesão: quando um módulo possui um _único objetivo_, onde todas as partes do módulo estão alinhadas com este objetivo (medida interna) <br/>
 `+`Acoplamento: _grau de dependência_ entre os módulos (medida externa) <br/>
 `=` **alta coesão** com **baixo acoplamento**
