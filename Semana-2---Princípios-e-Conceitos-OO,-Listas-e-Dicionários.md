@@ -6,7 +6,7 @@
 - Dados só devem ser modificados pelas operações que são parte do objeto -> **acesso é através da interface do objeto**
 - `A interface de um objeto é o conjunto das suas operações públicas`
 
-#### Visibilidade • 
+#### Visibilidade
 - Pública `+`: (padrão em Python) atributos e operações são **visíveis dentro da própria classe** e para todas as outras classes que a importarem
 - Protegida `#`: somente acessível pelas subclasses (não contemplada em Python). Convenção de **_** no início do nome
 - Privada `–`: atributos e operações ficam ocultos e só devem ser acessados na implementação da própria classe. Em Python usa-se: __ no início do nome para simular (Python troca <__nome> por _NomeClasse__nome)
@@ -29,10 +29,3 @@
 **Identidade**:
 - Identificador do objeto (object handle)
 - Endereço de memória de um objeto
-
-
-
-
-
-
-
