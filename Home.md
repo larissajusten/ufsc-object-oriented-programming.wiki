@@ -20,4 +20,4 @@ de programação orientada a objetos.
 **Aulas:**
 - [Semana 1](https://github.com/larissajusten/ufsc-object-oriented-programming/wiki/Semana-1---Princ%C3%ADpios-e-Conceitos-da-Orienta%C3%A7%C3%A3o-a-Objetos) - Princípios e Conceitos da Orientação a Objetos
 - [Semana 2](https://github.com/larissajusten/ufsc-object-oriented-programming/wiki/Semana-2---Princ%C3%ADpios-e-Conceitos-OO,-Listas-e-Dicion%C3%A1rios) - Princípios e Conceitos OO, Listas e Dicionários
-- Semana 3 - Diagrama de Classes, associação, agregação e composição
+- [Semana 3](https://github.com/larissajusten/ufsc-object-oriented-programming/wiki/Semana-3---Diagrama-de-Classes,-associa%C3%A7%C3%A3o,-agrega%C3%A7%C3%A3o-e-composi%C3%A7%C3%A3o) - Diagrama de Classes, associação, agregação e composição
