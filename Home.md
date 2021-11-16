@@ -33,7 +33,7 @@ de programação orientada a objetos.
   - ⛔ VPL - Classes e Objetos (26/11)
   - ⛔ VPL - Associação, Agregação e Composição (26/11)
 - [Semana 4](https://github.com/larissajusten/ufsc-object-oriented-programming/wiki/Semana-4---Heran%C3%A7a-e-Classes-Abstratas) - Herança e Classes Abstratas
-  - ⛔ Questionário (22/11)
+  - ✅ Questionário (22/11)
   - ⛔ VPL - Herança e Classes Abstratas (03/12)
   - ⛔ VPL - Controle de Chamados (03/12)
   - ⛔ VPL - Jogo de Cartas (03/12)
