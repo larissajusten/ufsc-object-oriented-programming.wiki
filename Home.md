@@ -19,6 +19,21 @@ de programação orientada a objetos.
 
 **Aulas:**
 - [Semana 1](https://github.com/larissajusten/ufsc-object-oriented-programming/wiki/Semana-1---Princ%C3%ADpios-e-Conceitos-da-Orienta%C3%A7%C3%A3o-a-Objetos) - Princípios e Conceitos da Orientação a Objetos
+  - ✅ Questionário (04/11)
+  - ✅ VPL - Ordenação de Vetor (08/11)
+  - ✅ GitHub Classroom - Jogo da Forca (04/11)
 - [Semana 2](https://github.com/larissajusten/ufsc-object-oriented-programming/wiki/Semana-2---Princ%C3%ADpios-e-Conceitos-OO,-Listas-e-Dicion%C3%A1rios) - Princípios e Conceitos OO, Listas e Dicionários
+  - ✅ Questionário (12/11)
+  - 🚧 Lista 1 (19/11)
+  - ⛔ Lista 2 (26/11)
+  - ⛔ Lista 3 (03/12)
 - [Semana 3](https://github.com/larissajusten/ufsc-object-oriented-programming/wiki/Semana-3---Diagrama-de-Classes,-associa%C3%A7%C3%A3o,-agrega%C3%A7%C3%A3o-e-composi%C3%A7%C3%A3o) - Diagrama de Classes, associação, agregação e composição
+  - ✅ Questionário (22/11)
+  - ✅ Modelagem primo chato (22/11)
+  - ⛔ VPL - Classes e Objetos (26/11)
+  - ⛔ VPL - Associação, Agregação e Composição (26/11)
 - Semana 4 - Herança e Classes Abstratas
+  - ✅ Questionário (22/11)
+  - ⛔ VPL - Herança e Classes Abstratas (03/12)
+  - ⛔ VPL - Controle de Chamados (03/12)
+  - ⛔ VPL - Jogo de Cartas (03/12)
