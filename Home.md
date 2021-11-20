@@ -2,7 +2,7 @@
 
 **Disciplina:** INE5404 - Programação Orientada a Objetos II <br/>
 **Turma:** 02208B <br/>
-**Carga horária:** 108 horas-aula Teóricas: 48 Práticas: 60 <br/>
+**Carga horária:** 108 horas-aula (teóricas: 48; práticas: 60) <br/>
 **Período:** 2º semestre de 2021 <br/>
 **Curso:** Ciências da Computação <br/>
 
