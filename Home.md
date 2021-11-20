@@ -24,13 +24,13 @@ de programação orientada a objetos.
   - ✅ GitHub Classroom - Jogo da Forca (04/11)
 - [Semana 2](https://github.com/larissajusten/ufsc-object-oriented-programming/wiki/Semana-2---Princ%C3%ADpios-e-Conceitos-OO,-Listas-e-Dicion%C3%A1rios) - Princípios e Conceitos OO, Listas e Dicionários
   - ✅ Questionário (12/11)
-  - 🚧 Lista 1 (19/11)
-  - ⛔ Lista 2 (26/11)
+  - ✅ Lista 1 (19/11)
+  - 🚧 Lista 2 (26/11)
   - ⛔ Lista 3 (03/12)
 - [Semana 3](https://github.com/larissajusten/ufsc-object-oriented-programming/wiki/Semana-3---Diagrama-de-Classes,-associa%C3%A7%C3%A3o,-agrega%C3%A7%C3%A3o-e-composi%C3%A7%C3%A3o) - Diagrama de Classes, associação, agregação e composição
   - ✅ Questionário (22/11)
   - ✅ Modelagem primo chato (22/11)
-  - ⛔ VPL - Classes e Objetos (26/11)
+  - 🚧 VPL - Classes e Objetos (26/11)
   - ⛔ VPL - Associação, Agregação e Composição (26/11)
 - [Semana 4](https://github.com/larissajusten/ufsc-object-oriented-programming/wiki/Semana-4---Heran%C3%A7a-e-Classes-Abstratas) - Herança e Classes Abstratas
   - ✅ Questionário (22/11)
