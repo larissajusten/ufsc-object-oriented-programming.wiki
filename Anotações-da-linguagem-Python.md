@@ -14,7 +14,7 @@
 - **`tupla = (2,)`**: particularidade de tuplas com um elemento
 - **`tupla = tuple([2,5,8])`**: ou `lista = list(tupla)`, convertendo de lista para tupla
 - **`tupla = (9,[2,5],12)`**: criando uma tupla com elemento mutável
-- **``**:
+- **`sobrecarga (overload)`**: não existe em python
 - **``**:
 - **``**:
 - **``**:
