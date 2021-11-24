@@ -30,8 +30,8 @@ de programação orientada a objetos.
 - [Semana 3](https://github.com/larissajusten/ufsc-object-oriented-programming/wiki/Semana-3---Diagrama-de-Classes,-associa%C3%A7%C3%A3o,-agrega%C3%A7%C3%A3o-e-composi%C3%A7%C3%A3o) - Diagrama de Classes, associação, agregação e composição
   - ✅ Questionário (22/11)
   - ✅ Modelagem primo chato (22/11)
-  - 🚧 VPL - Classes e Objetos (26/11)
-  - 🚧 VPL - Associação, Agregação e Composição (26/11)
+  - ✅ VPL - Classes e Objetos (26/11)
+  - ✅ VPL - Associação, Agregação e Composição (26/11)
 - [Semana 4](https://github.com/larissajusten/ufsc-object-oriented-programming/wiki/Semana-4---Heran%C3%A7a-e-Classes-Abstratas) - Herança e Classes Abstratas
   - ✅ Questionário (22/11)
   - ⛔ VPL - Herança e Classes Abstratas (03/12)
