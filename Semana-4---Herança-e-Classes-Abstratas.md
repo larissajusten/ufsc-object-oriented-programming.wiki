@@ -14,9 +14,9 @@
   ↑ | _sentido da dependência_ | ↑ <br/>
 - Classe Filha: `menor reusabilidade`, `mais específico`, `menor abstração` <br/>
 
-![nomeclaturaHeranca](https://github.com/larissajusten/ufsc-object-oriented-programming/blob/main/semana-4/nomaclatura_heranca.png)
+![nomeclaturaHeranca](https://github.com/larissajusten/ufsc-object-oriented-programming/blob/main/semana-4/wiki-images/nomaclatura_heranca.png)
 
-![TiposHerancas](https://github.com/larissajusten/ufsc-object-oriented-programming/blob/main/semana-4/tipos_de_heranca.png)
+![TiposHerancas](https://github.com/larissajusten/ufsc-object-oriented-programming/blob/main/semana-4/wiki-images/tipos_de_heranca.png)
 ---
 
 ## Classe Abstrata
