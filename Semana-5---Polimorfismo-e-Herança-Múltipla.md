@@ -20,16 +20,43 @@
 - Maior _flexibilidade_ para a escrita de _código reutilizável_
 - Em **Java** amarração tardia por padrão, mudando isso através da palavra-chave **final**
 
+![override-overload-java](https://github.com/larissajusten/ufsc-object-oriented-programming/blob/main/semana-5/wiki-images/override-overload-java.png)
+
 - **Desvantagem**: menor `eficiência computacional em C++`, há cerca de 15% de custo extra na chamada do método
 
 `Amarração Estática`(early binding)
 - Em C++ os **métodos são estaticamente amarrados** por default (independente do tipo do objeto)
 - Algumas linguagens deixam o programador decidir
+---
 
+### Exemplos:
+
+**- Sobrecarga:**
+
+![overloading](https://github.com/larissajusten/ufsc-object-oriented-programming/blob/main/semana-5/wiki-images/sobrecarga.png)
+
+
+**- Funções python:**
+
+![funcoes-python](https://github.com/larissajusten/ufsc-object-oriented-programming/blob/main/semana-5/wiki-images/funcoes-python.png)
+
+
+**- Operações python:**
+
+![operacoes-python](https://github.com/larissajusten/ufsc-object-oriented-programming/blob/main/semana-5/wiki-images/operacoes-python.png)
+
+
+**- Duck typing:**
+
+![duck-typing-1](https://github.com/larissajusten/ufsc-object-oriented-programming/blob/main/semana-5/wiki-images/duck-typing.png)
+![duck-typing-2](https://github.com/larissajusten/ufsc-object-oriented-programming/blob/main/semana-5/wiki-images/duck-typing-2.png)
+
+
+---
 ### Herança Múltipla
 - Classe que herda mais de uma superclasse
 
-[img animal]
+![heranca-multipla-animal](https://github.com/larissajusten/ufsc-object-oriented-programming/blob/main/semana-5/wiki-images/heranca-multipla.png)
 
 > Se um método da superclasse Animal é redefinido nas subclasses (mamífero e voador), qual método o objeto Morcego irá usar? (`problema do diamante`) <br/>
 
