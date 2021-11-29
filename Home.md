@@ -39,5 +39,7 @@ de programação orientada a objetos.
   - ⛔ VPL - Controle de Chamados (03/12)
   - ⛔ VPL - Jogo de Cartas (03/12)
 - Semana 5 - Polimorfismo e Herança Múltipla
-  - ⛔ Questionário (29/11)
-  - ⛔ Exercicio polimorfismo (29/11)
+  - ⛔ **Questionário (29/11)**
+  - ⛔ **Exercicio polimorfismo (29/11)**
+  - ⛔ Exemplos jupyter notebook
+  - ⛔ Exercicios jupyter notebook
