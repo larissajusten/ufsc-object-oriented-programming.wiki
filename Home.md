@@ -37,3 +37,6 @@ de programação orientada a objetos.
   - ⛔ VPL - Herança e Classes Abstratas (03/12)
   - ⛔ VPL - Controle de Chamados (03/12)
   - ⛔ VPL - Jogo de Cartas (03/12)
+- Semana 5 - Polimorfismo e Herança Múltipla
+  - ⛔ Questionário (29/11)
+  - ⛔ Exercicio polimorfismo (29/11)
