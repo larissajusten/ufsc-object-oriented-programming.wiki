@@ -16,6 +16,11 @@
 - **`tupla = (9,[2,5],12)`**: criando uma tupla com elemento mutável
 - **`sobrecarga (overload)`**: definição de múltiplas assinaturas
 para um mesmo método, **não existe em python**
+- **`funções variaticas`**:
+- **`métodos estáticos`**:
+- **`identidade = end de memória`**:
+- **`frozenset`**:
+- **``**:
 - **``**:
 - **``**:
 - **``**:
