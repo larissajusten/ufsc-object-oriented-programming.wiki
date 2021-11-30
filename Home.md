@@ -26,7 +26,8 @@ de programação orientada a objetos.
   - ✅ Questionário (12/11)
   - ✅ Lista 1 (19/11)
   - ✅ Lista 2 (26/11)
-  - 🚧 Lista 3 (03/12)
+  - ✅ Lista 3 (03/12)
+  - ⛔ Uncle bob
 - [Semana 3](https://github.com/larissajusten/ufsc-object-oriented-programming/wiki/Semana-3---Diagrama-de-Classes,-associa%C3%A7%C3%A3o,-agrega%C3%A7%C3%A3o-e-composi%C3%A7%C3%A3o) - Diagrama de Classes, associação, agregação e composição
   - ✅ Questionário (22/11)
   - ✅ Modelagem primo chato (22/11)
@@ -34,12 +35,12 @@ de programação orientada a objetos.
   - ✅ VPL - Associação, Agregação e Composição (26/11)
 - [Semana 4](https://github.com/larissajusten/ufsc-object-oriented-programming/wiki/Semana-4---Heran%C3%A7a-e-Classes-Abstratas) - Herança e Classes Abstratas
   - ✅ Questionário (22/11)
-  - ⛔ Exercicio jupyter notebook
-  - ⛔ VPL - Herança e Classes Abstratas (03/12)
+  - 🚧 Exercicio jupyter notebook
+  - 🚧 VPL - Herança e Classes Abstratas (03/12)
   - ⛔ VPL - Controle de Chamados (03/12)
   - ⛔ VPL - Jogo de Cartas (03/12)
-- Semana 5 - Polimorfismo e Herança Múltipla
+- [Semana 5](https://github.com/larissajusten/ufsc-object-oriented-programming/wiki/Semana-5---Polimorfismo-e-Heran%C3%A7a-M%C3%BAltipla) - Polimorfismo e Herança Múltipla
   - ✅ Questionário (29/11)
   - ✅ Exercicio polimorfismo (29/11)
-  - ⛔ Exemplos jupyter notebook
-  - ⛔ Exercicios jupyter notebook
+  - 🚧 Exemplos jupyter notebook
+  - 🚧 Exercicios jupyter notebook
