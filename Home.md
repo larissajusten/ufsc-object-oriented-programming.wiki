@@ -44,3 +44,4 @@ de programação orientada a objetos.
   - ✅ Exercicio polimorfismo (29/11)
   - 🚧 Exemplos jupyter notebook
   - 🚧 Exercicios jupyter notebook
+- Semana 6 - Técnicas de Desenvolvimento de Sistemas de Software: princípios SOLID
