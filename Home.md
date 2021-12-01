@@ -36,8 +36,8 @@ de programação orientada a objetos.
 - [Semana 4](https://github.com/larissajusten/ufsc-object-oriented-programming/wiki/Semana-4---Heran%C3%A7a-e-Classes-Abstratas) - Herança e Classes Abstratas
   - ✅ Questionário (22/11)
   - 🚧 Exercicio jupyter notebook
-  - 🚧 VPL - Herança e Classes Abstratas (03/12)
-  - ⛔ VPL - Controle de Chamados (03/12)
+  - ✅ VPL - Herança e Classes Abstratas (03/12)
+  - ✅ VPL - Controle de Chamados (03/12)
   - ⛔ VPL - Jogo de Cartas (03/12)
 - [Semana 5](https://github.com/larissajusten/ufsc-object-oriented-programming/wiki/Semana-5---Polimorfismo-e-Heran%C3%A7a-M%C3%BAltipla) - Polimorfismo e Herança Múltipla
   - ✅ Questionário (29/11)
