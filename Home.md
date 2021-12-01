@@ -45,3 +45,5 @@ de programação orientada a objetos.
   - 🚧 Exemplos jupyter notebook
   - 🚧 Exercicios jupyter notebook
 - Semana 6 - Técnicas de Desenvolvimento de Sistemas de Software: princípios SOLID
+  - ⛔ Quiz sobre SOLID - (06/12)
+  - ⛔ Diagrama UML do Projeto Final (18/12)
