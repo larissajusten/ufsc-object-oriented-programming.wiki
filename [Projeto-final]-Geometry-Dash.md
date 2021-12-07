@@ -1,8 +1,11 @@
 **Projeto Final:** -> [GITHUB](https://github.com/INE-UFSC/projeto-final-grupo-6-2021-2)
 
 **Grupo:** Grupo 6 <br/>
-**Descrição:** Jogo inspirado em Geometry Dash
-
+**Descrição:** Jogo inspirado em Geometry Dash <br/>
+<br/>
+<img src="https://images.sftcdn.net/images/t_app-cover-l,f_auto/p/b57ee920-9b2f-11e6-8b33-00163ed833e7/2416996214/geometry-dash-screenshot.jpg" data-canonical-src="https://images.sftcdn.net/images/t_app-cover-l,f_auto/p/b57ee920-9b2f-11e6-8b33-00163ed833e7/2416996214/geometry-dash-screenshot.jpg" width="400" height="200" />
+<br/>
+<br/>
 **Integrantes:**  
 👨🏻‍🏫 Felipe Backes Kettl - (21100129) - fekettl@gmail.com // f.kettl@grad.ufsc.br <br/>
 👨🏻‍🏫 Larissa Espelocin Justen - (21250092) - larissajusten@gmail.com // larissa.justen@grad.ufsc.br <br/>
