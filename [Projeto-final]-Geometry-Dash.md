@@ -2,8 +2,7 @@
 <br/>
 <br/>
 
-**Projeto Final:** -> [GITHUB](https://github.com/INE-UFSC/projeto-final-grupo-6-2021-2)
-
+**Link do repositório:** -> [GITHUB](https://github.com/INE-UFSC/projeto-final-grupo-6-2021-2) <br/>
 **Grupo:** Grupo 6 <br/>
 **Descrição:** Jogo inspirado em Geometry Dash <br/>
 
