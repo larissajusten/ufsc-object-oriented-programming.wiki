@@ -48,7 +48,7 @@ de programação orientada a objetos.
   - ✅ Quiz sobre SOLID - (06/12)
   - ⛔ Diagrama UML do Projeto Final (18/12)
 
-**Projeto Final:**
+**Projeto Final:** - [Link no github](https://github.com/INE-UFSC/projeto-final-grupo-6-2021-2)
 - ✅ [Descrição do jogo](https://docs.google.com/document/d/11Sjg-QVKnYUtCYDwEa6KF79Y0AAqjIvEQDrDuh1V_mI/edit?usp=sharing)
 - ⛔ Diagramas UML (18/12)
 - ⛔ Interface Gráfica (13/02/22)
