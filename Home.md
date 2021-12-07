@@ -45,5 +45,5 @@ de programação orientada a objetos.
   - 🚧 Exemplos jupyter notebook
   - 🚧 Exercicios jupyter notebook
 - [Semana 6](https://github.com/larissajusten/ufsc-object-oriented-programming/wiki/Semana-6---T%C3%A9cnicas-de-Desenvolvimento-de-Sistemas-de-Software:-princ%C3%ADpios-SOLID) - Técnicas de Desenvolvimento de Sistemas de Software: princípios SOLID
-  - ⛔ Quiz sobre SOLID - (06/12)
-  - ⛔ Diagrama UML do Projeto Final (18/12)
+  - ✅ Quiz sobre SOLID - (06/12)
+  - ✅ Diagrama UML do Projeto Final (18/12)
