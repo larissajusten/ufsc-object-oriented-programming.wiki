@@ -21,9 +21,21 @@
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; ↕ <br/>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; `window manager` <br/>
 
+---
+### Game Dev #1 - Narrativa e Diegese
+- **Narrativa:** `história` que o jogo conta. Todos os elementos do jogo devem trabalhar para reforçar a narrativa
+- **Elementos diegéticos:** fazem `parte do universo` do jogo. Os personagens estão cientes que os elementos existem
+- **Elementos não diegéticos:** estão `fora do universo` do jogo. São utilizados para dar feedback ao jogador
 
-
-
+### Game Dev #2 - Por onde começo?
+1. Parta da descrição do jogo
+2. Tudo que tem estado ou comportamento é uma classe
+3. Tudo que ocupa o espaço do jogo é uma classe
+4. Barras de status/informações e elementos do tipo são classes
+5. Detalhe essa descrição durante o desenvolvimento do jogo para gerar o manual de desenvolvimento
+6. Busque por assets para não ter que desenhar tudo
+7. Implemente um protótipo primeiro
+8. Jogabilidade >>> Complexidade
 
 
 
