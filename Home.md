@@ -50,4 +50,4 @@ de programação orientada a objetos.
 - [Semana 7](https://github.com/larissajusten/ufsc-object-oriented-programming/wiki/Semana-7---Interface-Gr%C3%A1fica-com-o-Usu%C3%A1rio-(GUI)) - Interface Gráfica com o Usuário (GUI)
   - ✅ Questionário (13/12)
   - ⛔ ⚠️  Questionário Assíncrono (Avaliação) (abre 17/12 às 00h)
-- Semana 8 - Interface e Persistência
+- [Semana 8](https://github.com/larissajusten/ufsc-object-oriented-programming/wiki/Semana-8---Interface-e-Persist%C3%AAncia) - Interface e Persistência
