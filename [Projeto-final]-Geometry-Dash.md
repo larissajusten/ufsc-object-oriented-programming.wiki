@@ -14,7 +14,7 @@
 
 **Cronograma de atividades:**
 - ✅ [Descrição do jogo](https://docs.google.com/document/d/11Sjg-QVKnYUtCYDwEa6KF79Y0AAqjIvEQDrDuh1V_mI/edit?usp=sharing)
-- ⛔ Diagramas UML (18/12)
-- ⛔ Interface Gráfica (13/02/22)
-- ⛔ Protótipo do jogo (13/02/22)
+- ✅ Diagramas UML (18/12)
+- ✅ Interface Gráfica (13/02/22)
+- ✅ Protótipo do jogo (13/02/22)
 - ⛔ Versão final com relatório e vídeo (13/03/22)
