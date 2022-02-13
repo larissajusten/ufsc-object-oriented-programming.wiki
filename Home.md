@@ -53,4 +53,4 @@ de programação orientada a objetos.
 - [Semana 8](https://github.com/larissajusten/ufsc-object-oriented-programming/wiki/Semana-8---Interface-e-Persist%C3%AAncia) - Interface e Persistência
   - ❌ Questionário (01/02)
 - [Semana 9](https://github.com/larissajusten/ufsc-object-oriented-programming/wiki/Semana-9---Tratamento-de-exce%C3%A7%C3%B5es) - Tratamento de exceções
-  - ⛔ Questionário (07/02)
+  - ❌ Questionário (07/02)
