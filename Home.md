@@ -57,4 +57,6 @@ de programação orientada a objetos.
   - ✅ VPL - Controle do Elevador (13/02)
 - [Semana 10](https://github.com/larissajusten/ufsc-object-oriented-programming/wiki/%5BSemana-10%5D-Arquitetura-MVC) - Arquitetura MVC
   - ✅ Questionário (14/02)
-  - ✅ VPL - Controle de Impostos (20/02) 
+  - ✅ VPL - Controle de Impostos (20/02)
+- [Semana 11]() - Padrões de Projeto
+  - ✅ Questionário (21/02)
