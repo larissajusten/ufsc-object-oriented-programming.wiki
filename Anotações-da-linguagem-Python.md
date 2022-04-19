@@ -20,7 +20,3 @@ para um mesmo método, **não existe em python**
 - **`métodos estáticos`**:
 - **`identidade = end de memória`**:
 - **`frozenset`**:
-- **``**:
-- **``**:
-- **``**:
-- **``**:
