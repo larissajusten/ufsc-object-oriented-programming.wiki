@@ -33,7 +33,7 @@
 
 **- Sobrecarga:**
 
-![overloading](https://github.com/larissajusten/ufsc-object-oriented-programming/tree/main/semana-05/wiki-images/sobrecarga.png)
+![overloading](https://github.com/larissajusten/ufsc-object-oriented-programming/blob/main/semana-05/wiki-images/sobrecarga.png)
 
 
 **- Funções python:**
