@@ -38,12 +38,12 @@
 
 **- Funções python:**
 
-![funcoes-python](https://github.com/larissajusten/ufsc-object-oriented-programming/tree/main/semana-05/wiki-images/funcoes-python.png)
+![funcoes-python](https://github.com/larissajusten/ufsc-object-oriented-programming/blob/main/semana-05/wiki-images/funcoes-python.png)
 
 
 **- Operações python:**
 
-![operacoes-python](https://github.com/larissajusten/ufsc-object-oriented-programming/tree/main/semana-05/wiki-images/operacoes-python.png)
+![operacoes-python](https://github.com/larissajusten/ufsc-object-oriented-programming/blob/f5572c62c258a42488b286d47e9ad8e68b0f9c02/semana-05/wiki-images/operacoes-python.png)
 
 
 **- Duck typing:**
