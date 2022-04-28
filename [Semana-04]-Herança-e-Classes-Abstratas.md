@@ -16,7 +16,7 @@
 
 ![nomeclaturaHeranca](https://github.com/larissajusten/ufsc-object-oriented-programming/blob/main/semana-4/wiki-images/nomaclatura_heranca.png)
 
-![TiposHerancas](https://github.com/larissajusten/ufsc-object-oriented-programming/blob/main/semana-4/wiki-images/tipos_de_heranca.png)
+![TiposHerancas](https://github.com/larissajusten/ufsc-object-oriented-programming/blob/main/semana-04/wiki-images/tipos_de_heranca.png)
 ---
 
 ## Classe Abstrata
