@@ -73,7 +73,7 @@ Principais tipos de relacionamento
 
 #### Grau de acoplamentos: Dependencia > Associação > Agregação > Composição > Generalização
 
-![ligacaoUML](https://lh3.googleusercontent.com/proxy/ylCvczTkhdDlietVBQ-dyQerhG_TJOtwYUX3S4yTsOq4IDy42zBDrJZUYSW-KyctLJNL7mpwmdGPLRnhqQ)
+![ligacaoUML](https://d3n817fwly711g.cloudfront.net/uploads/2012/03/Class-Diagram-Relationships.png)
 
 
 
