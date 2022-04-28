@@ -20,7 +20,7 @@
 - Maior _flexibilidade_ para a escrita de _código reutilizável_
 - Em **Java** amarração tardia por padrão, mudando isso através da palavra-chave **final**
 
-![override-overload-java](https://github.com/larissajusten/ufsc-object-oriented-programming/tree/main/semana-05/wiki-images/override-overload-java.png)
+![override-overload-java](https://github.com/larissajusten/ufsc-object-oriented-programming/blob/main/semana-05/wiki-images/override-overload-java.png)
 
 - **Desvantagem**: menor `eficiência computacional em C++`, há cerca de 15% de custo extra na chamada do método
 
