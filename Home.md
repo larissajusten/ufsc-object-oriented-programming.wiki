@@ -1,4 +1,4 @@
-> Wiki dedicada aos estudos e anotações realizadas ao longo da disciplica de Programação Orientada a Objetos II.
+> Wiki dedicada aos estudos e anotações realizadas ao longo da disciplina de Programação Orientada a Objetos II.
 
 **Disciplina:** INE5404 - Programação Orientada a Objetos II <br/>
 **Turma:** 02208B <br/>
