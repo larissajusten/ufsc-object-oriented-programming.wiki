@@ -17,4 +17,4 @@
 - ✅ Diagramas UML (18/12)
 - ✅ Interface Gráfica (13/02/22)
 - ✅ Protótipo do jogo (13/02/22)
-- ⛔ Versão final com relatório e vídeo (13/03/22)
+- ✅ Versão final com relatório e vídeo (13/03/22)
